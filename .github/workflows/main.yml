@@ -17,5 +17,8 @@ jobs:
       with:
         fetch-depth: 1
 
+    - name: Integrate ReSukiSU
+      run: curl -LSs "https://raw.githubusercontent.com/ReSukiSU/ReSukiSU/main/kernel/setup.sh" | bash
+
     - name: Setup kernel source and build
       run: bash kernel_setup.sh
