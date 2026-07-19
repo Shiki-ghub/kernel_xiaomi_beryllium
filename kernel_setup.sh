@@ -10,7 +10,7 @@
 CURRENT_DIR="$(pwd)"
 KERNELNAME="perf+"
 KERNEL_DIR="$CURRENT_DIR"
-AK_REPO="https://github.com/Shiki-ghub/AnyKernel3"
+AK_REPO="https://github.com/PainKiller3/AnyKernel3"
 AK_DIR="$HOME/AnyKernel3"
 TC_DIR="$HOME/pg-clang"
 # End Config
