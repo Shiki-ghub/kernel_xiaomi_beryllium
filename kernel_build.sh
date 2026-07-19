@@ -14,6 +14,7 @@ ARCH="arm64"
 SUBARCH="arm64"
 export ARCH SUBARCH
 export KBUILD_BUILD_USER="PaperBoy"
+export KBUILD_BUILD_HOST="bokir"
 
 KERNEL_IMG=$KERNEL_DIR/out/arch/$ARCH/boot/Image.gz-dtb
 
